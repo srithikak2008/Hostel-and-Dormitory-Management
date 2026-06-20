@@ -1,0 +1,105 @@
+.table-page { max-width: 1200px; }
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.page-header h2 { font-size: 26px; }
+.page-sub { color: var(--text-muted); font-size: 13px; margin-top: 4px; }
+
+.form-card { margin-bottom: 20px; }
+.card-title { font-size: 16px; margin-bottom: 18px; }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+}
+.form-actions {
+  grid-column: 1 / -1;
+  padding-top: 4px;
+}
+
+.table-toolbar {
+  margin-bottom: 16px;
+}
+
+.search-input {
+  padding: 9px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  width: 320px;
+  background: #fff;
+  color: var(--text);
+  transition: border 0.2s;
+}
+.search-input:focus { border-color: var(--primary-light); outline: none; }
+
+.table-wrap { overflow-x: auto; }
+
+.btn-sm { padding: 5px 12px; font-size: 12px; border-radius: 6px; }
+
+/* Room grid cards */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.room-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  border-top: 4px solid var(--border);
+}
+.room-card.available { border-top-color: var(--success); }
+.room-card.full { border-top-color: var(--danger); }
+
+.room-number { font-size: 20px; font-family: 'Poppins', sans-serif; font-weight: 700; }
+.room-block { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+
+.room-detail { display: flex; justify-content: space-between; font-size: 13px; padding: 5px 0; border-bottom: 1px solid var(--border); }
+.room-detail:last-of-type { border-bottom: none; }
+
+.occupancy-bar {
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+.occupancy-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--success);
+  transition: width 0.3s;
+}
+.occupancy-fill.high { background: var(--danger); }
+
+/* Filters */
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 7px 16px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
